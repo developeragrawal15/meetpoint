@@ -1,6 +1,6 @@
 import type { POI } from '../types'
 
-const OVERPASS = 'https://overpass-api.de/api/interpreter'
+const OVERPASS = '/api/overpass'
 
 export async function findMeetingPlaces(lat: number, lng: number, radiusM = 1200): Promise<POI[]> {
   const q = `
